@@ -1,0 +1,1011 @@
+fileFormatVersion: 2
+guid: 8775440e65cc54430a8c302c13f5272a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4505579251983112153
+    second: JungleDecorations_0
+  - first:
+      213: 419713767065709514
+    second: JungleDecorations_1
+  - first:
+      213: -5790324077626952049
+    second: JungleDecorations_2
+  - first:
+      213: 6450968959289116767
+    second: JungleDecorations_3
+  - first:
+      213: -9167249428081114275
+    second: JungleDecorations_4
+  - first:
+      213: -178564997648267911
+    second: JungleDecorations_5
+  - first:
+      213: -4970647438528065886
+    second: JungleDecorations_6
+  - first:
+      213: -3865987420172241432
+    second: JungleDecorations_7
+  - first:
+      213: 8044507677263047147
+    second: JungleDecorations_8
+  - first:
+      213: -3830236784159562641
+    second: JungleDecorations_9
+  - first:
+      213: -3321294964568960421
+    second: JungleDecorations_10
+  - first:
+      213: -8751178332798899050
+    second: JungleDecorations_11
+  - first:
+      213: 7406668868068178262
+    second: JungleDecorations_12
+  - first:
+      213: -7775991416763330053
+    second: JungleDecorations_13
+  - first:
+      213: -7004357212241429827
+    second: JungleDecorations_14
+  - first:
+      213: 975383224987811810
+    second: JungleDecorations_15
+  - first:
+      213: 3017566721621568308
+    second: JungleDecorations_16
+  - first:
+      213: -4164066514823389818
+    second: JungleDecorations_17
+  - first:
+      213: 1045809654307841124
+    second: JungleDecorations_18
+  - first:
+      213: -1696891555619056417
+    second: JungleDecorations_19
+  - first:
+      213: 3330988258699338469
+    second: JungleDecorations_20
+  - first:
+      213: -2063196341391782002
+    second: JungleDecorations_21
+  - first:
+      213: -7908825075787770174
+    second: JungleDecorations_22
+  - first:
+      213: 4702986716030786230
+    second: JungleDecorations_23
+  - first:
+      213: -252292491578772130
+    second: JungleDecorations_24
+  - first:
+      213: 5032535162569162254
+    second: JungleDecorations_25
+  - first:
+      213: -7030141955406377206
+    second: JungleDecorations_26
+  - first:
+      213: 5399273573141333389
+    second: JungleDecorations_27
+  - first:
+      213: -6593606632484942656
+    second: JungleDecorations_28
+  - first:
+      213: -7223911870085838991
+    second: JungleDecorations_29
+  - first:
+      213: 703471413249116721
+    second: JungleDecorations_30
+  - first:
+      213: 8916776677609667448
+    second: JungleDecorations_31
+  - first:
+      213: 786894293212188237
+    second: JungleDecorations_32
+  - first:
+      213: -3651038452338694601
+    second: JungleDecorations_33
+  - first:
+      213: -457735035132939043
+    second: JungleDecorations_34
+  - first:
+      213: 1236787645543910644
+    second: JungleDecorations_35
+  - first:
+      213: 1640852461652315321
+    second: JungleDecorations_36
+  - first:
+      213: 2318535074649584227
+    second: JungleDecorations_37
+  - first:
+      213: 7436792042643238268
+    second: JungleDecorations_38
+  - first:
+      213: -6268876159440488823
+    second: JungleDecorations_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Vine Long
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 102
+        width: 18
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3afbe28256a74ef7b8b9807613db187
+      internalID: -33558652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monstera
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 152
+        width: 56
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 060d449f39827443db47dd2bc804d702
+      internalID: 1646009454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine Short
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 152
+        width: 18
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d387ddc99635e4fa1be2f78957ba1a34
+      internalID: -1511805832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign Arrow
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 154
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7344342c5a6c04e27994552d51205d87
+      internalID: -864607464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign Danger
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 154
+        width: 44
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ef706f1174284585a4ad285432d7eeb
+      internalID: -535943274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heliconia
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 158
+        width: 26
+        height: 44
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c3857d8fda6e4f23ab97c42e6063703
+      internalID: 186122787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bush Flowers
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 160
+        width: 76
+        height: 42
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baf9f6ea984dd47419d26a0c0be70c1f
+      internalID: 2045198787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine Swag 2
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 160
+        width: 70
+        height: 42
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d5a8f624153a44ecb7732c6713a306a
+      internalID: 2141232532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bush Spiky
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 162
+        width: 62
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c6eb0e61130c47fb9e60f938789101c
+      internalID: 1497452505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bush Pink
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 60
+        width: 64
+        height: 38
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58284639fb4c54b82bfc512253fb4eef
+      internalID: -1227342991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bird Of Paradise
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 60
+        width: 30
+        height: 38
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42f81b1cc8a3243aebf3c07199654782
+      internalID: 1429989527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bush Round
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 62
+        width: 52
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ee733133091742c48d0041f8cf59fa8
+      internalID: 691489518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bush Red Flowers
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 62
+        width: 58
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41af43eaedde8455aa50cbb96c73d4dc
+      internalID: 678038430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crate
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 64
+        width: 34
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef0df234f6f6845cc8a0896dcfe2a355
+      internalID: 546329817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big Leaf
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 64
+        width: 40
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fb8da6735674454592975e0caec5b15
+      internalID: -1422641371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine Swag 1
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 64
+        width: 100
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a19e1139357d54274a6c3b5d4fc58073
+      internalID: -1373782943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hibiscus
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 66
+        width: 28
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f05e6dcf47d349b0868f457978cb7ed
+      internalID: 66545313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern 1
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 66
+        width: 52
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c704d31e92e6b41b5b858b74b1323e7c
+      internalID: -895311329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rock 3
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 24
+        width: 28
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2721de4b367434f8ea2ff907ccabd8e5
+      internalID: 2009542707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orchid
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 26
+        width: 26
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ff09b1de0aab4768a6ef8ff6f06fa4a
+      internalID: -1497149139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tall Grass
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 26
+        width: 40
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 808876940e11b4e22a91c4342cf1533d
+      internalID: 53562112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stump
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 26
+        width: 36
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daf272ebc1fe0480c8537c8fbcc92e46
+      internalID: 1972589298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rock 2
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 28
+        width: 50
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32528575dc1d44ad7a73d826f4f4849c
+      internalID: -672073298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern 2
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 30
+        width: 40
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0e445a664513437ba7a0eb596bfc6c6
+      internalID: -37756532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Log
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 30
+        width: 70
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f049b832ee3c04f4a88707be1c38ce1a
+      internalID: 841775526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Yellow Flowers
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 32
+        width: 26
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbed2fe8916e84910a17a85a20dfce6a
+      internalID: 157138072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rock 1
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 32
+        width: 38
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a39222e269504412ae1deb5ad1b6661
+      internalID: -550727781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grass 3
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 34
+        width: 34
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed4b57a6fc0ef4e9f9fd4b6c58ff029f
+      internalID: -227179929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Red
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 34
+        width: 24
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 124148f24b0bf467085e1fb5ae49d7b6
+      internalID: -588386709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushrooms
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 34
+        width: 32
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bccf17069e514b08bfec7a006447a0f
+      internalID: 562056813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grass 1
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 30
+        height: 18
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 809b9802d6bbf4d99ba0bbdc9bd3e844
+      internalID: -1910629215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fruit
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 2
+        width: 32
+        height: 18
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3f05afceaf80404dad110757e07dd1d
+      internalID: 1138004710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grass 2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 6
+        width: 22
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa49101d647d34a64918d7ee6236a059
+      internalID: 1519637719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b051a40b338e445c79e8f50acab533d2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Big Leaf: -1422641371
+      Bird Of Paradise: 1429989527
+      Bush Flowers: 2045198787
+      Bush Pink: -1227342991
+      Bush Red Flowers: 678038430
+      Bush Round: 691489518
+      Bush Spiky: 1497452505
+      Crate: 546329817
+      Fern 1: -895311329
+      Fern 2: -37756532
+      Fruit: 1138004710
+      Grass 1: -1910629215
+      Grass 2: 1519637719
+      Grass 3: -227179929
+      Heliconia: 186122787
+      Hibiscus: 66545313
+      Log: 841775526
+      Monstera: 1646009454
+      Mushroom Red: -588386709
+      Mushrooms: 562056813
+      Orchid: -1497149139
+      Rock 1: -550727781
+      Rock 2: -672073298
+      Rock 3: 2009542707
+      Sign Arrow: -864607464
+      Sign Danger: -535943274
+      Stump: 1972589298
+      Tall Grass: 53562112
+      Vine Long: -33558652
+      Vine Short: -1511805832
+      Vine Swag 1: -1373782943
+      Vine Swag 2: 2141232532
+      Yellow Flowers: 157138072
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
